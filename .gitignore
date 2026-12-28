@@ -1,0 +1,13 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+.build/
+build/
+*.xcuserstate
+*.xcresult
+
+# Local signing
+/Local.xcconfig
+*.p12
+*.mobileprovision
+*.cer

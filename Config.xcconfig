@@ -1,0 +1,2 @@
+// Optional signing settings for this Mac. See docs/guide.md.
+#include? "Local.xcconfig"
