@@ -6,13 +6,15 @@
 
 <p>
   <img src="docs/screenshots/library.png" width="30%" alt="在文件库里打开文件或试用示例">
-  <img src="docs/screenshots/keyboard.png" width="30%" alt="编辑 Python 时用键盘上方的快捷符号栏">
+  <img src="docs/screenshots/quick-edit.gif" width="30%" alt="在模拟器里把拍摄间隔从 3 秒改成 30 秒，保存后从最近打开重读">
   <img src="docs/screenshots/selectall.png" width="30%" alt="保存左侧的全选按钮和选中的正文">
 </p>
 
 ## 我最喜欢的，居然是「最近打开」
 
-哪怕只是点进去看了一眼，一个字都没改，文件也会出现在这里。下次点一下，就能读到原文件现在的内容。对我来说，省下的那几次翻找，比多一个按钮实用得多。
+动图里，我把 `晚霞.py` 的拍摄间隔从 3 秒改成 30 秒，存好退出来，文件就排在了第一位。
+
+其实，哪怕只是打开文件看了一眼，一个字都没改，它也会出现在这里。下次点一下，就能读到原文件现在的内容。对我来说，省下的那几次翻找，比多一个按钮实用得多。
 
 轻码在本机记住最近 30 个文件的位置。长按可以移除记录，原文件会留在原处。如果文件被移走或访问权限失效，可能需要用「打开文件」再选一次。
 
@@ -46,4 +48,4 @@
 
 如果遇到一个让轻码犯难的文件，欢迎[提个 Issue](https://github.com/okicando/Qingma/issues)。告诉我文件有多大、哪一步出了问题就很有帮助。真实内容记得先打码。
 
-[MIT 许可证](LICENSE) · [iPad 截图](docs/screenshots/ipad.png) · [JSON 编辑截图](docs/screenshots/json.png)
+[MIT 许可证](LICENSE) · [iPad 截图](docs/screenshots/ipad.png) · [快捷键工具栏](docs/screenshots/keyboard.png) · [JSON 编辑截图](docs/screenshots/json.png)
